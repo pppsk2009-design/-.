@@ -18,7 +18,7 @@ Send an authenticated request to `POST /admin/keys`:
 curl -X POST http://localhost:3000/admin/keys \
   -H "Authorization: Bearer YOUR_ADMIN_TOKEN" \
   -H "Content-Type: application/json" \
-  -d '{"hours":3,"count":1,"note":"test license"}'
+  -d '{"hours":30,"count":1,"note":"test license"}'
 ```
 
 The API returns a key like `PWUP-A1B2-C3D4-E5F6`. The three-hour period starts when the key is created.
