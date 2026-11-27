@@ -1,0 +1,9 @@
+{
+  "name": "pwup-standalone-license-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone time-limited license API for a legitimate application",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
